@@ -6,7 +6,7 @@ I use Nvidia shadowplay to capture clips, but shadowplay cannot make the clips l
 How to use?
 the first option only compresses the files in the "high res" folder, drag the files that you want to be compressed in this folder, start the script and it will compress them and save the compressed files in the "compressed" folder, the original high res clips will be deleted
 
-the second option saves every clip within the "Videos" folder to the "compressed" folder
+the second option compresses and saves every clip within the "Videos" folder to the "compressed" folder
 
 Note: for now i only tested it in the "Videos" folder, if you want to change the folder, edit the path in the batch script!
 
