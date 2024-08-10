@@ -24,3 +24,6 @@ right click on the start button > system > advanced system settings > environmen
 to check if it works, open cmd and type in HandBrakeCli, if it comes up with an answer, its done! now you can run the script!
 
 The idea was made by Spooky, code has been written by ChatGpt, it took longer than it should have..
+
+Hope you will find it useful, if you got any questions, or if you found bugs, let me know!
+upgrading the script is allowed, as long as you mention me as the original poster!
