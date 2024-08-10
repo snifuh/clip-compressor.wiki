@@ -1,4 +1,4 @@
-##Welcome, this is the compressor script i came up with!## 
+##Welcome, this is the compressor script i came up with!
 
 #Why was this made?#
 I use Nvidia shadowplay to capture clips, but shadowplay cannot make the clips less than 15mbs so i couldn't show it to my friends because of the upload size restrictions. I used to capture the clips and compress them via Microsofts Clip Champ one by one, but that took waaay to long and it was complicated to work with multiple clips, so i came up with this script to make my life easier!
