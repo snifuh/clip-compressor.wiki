@@ -23,4 +23,8 @@ right click on the start button > system > advanced system settings > environmen
 to check if it works, open cmd and type in HandBrakeCli, if it comes up with an answer, its done! now you can run the script!
 for the folder, just move the handbrake folder to your C drive manually!
 
+
+### Edit: Discord update
+## Discord has reduced the upload limit to 8-10mbs, which sucks and it makes the script uselss since the compressed clips are around 10mbs or so, you could try lowering the capture settings but that will make the clips look even worse, F discord
+
 The idea was made by Spooky, code has been written by ChatGpt, it took longer than it should have..
