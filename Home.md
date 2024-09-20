@@ -25,6 +25,6 @@ for the folder, just move the handbrake folder to your C drive manually!
 
 
 ### Edit: Discord update
-## Discord has reduced the upload limit to 8-10mbs, which sucks and it makes the script uselss since the compressed clips are around 10mbs or so, you could try lowering the capture settings but that will make the clips look even worse, F discord
+Discord has lowered the upload size limit, so now the 480p compression is basically useless, to find a way around this i added an option that lets you compress to 360p!
 
 The idea was made by Spooky, code has been written by ChatGpt, it took longer than it should have..
