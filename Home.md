@@ -4,7 +4,7 @@ Check out Handbrake!
 https://handbrake.fr/docs/
 
 Why was this made?
-I use Nvidia shadowplay to capture clips, but shadowplay cannot make the clips less than 15mbs so i couldn't show it to my friends because of the upload size restrictions. I used to capture the clips and compress them via Microsofts Clip Champ one by one, but that took waaay to long and it was complicated to work with multiple clips, so i came up with this script to make my life easier!
+I use Nvidia shadowplay to capture clips, but shadowplay cannot make the clips less than 15mbs so i couldn't show it to my friends because of the upload size restrictions. I used to capture the clips and compress them via Microsofts Clip Champ one by one, but that took waaay too long and it was complicated to work with multiple clips, so i came up with this script to make my life easier!
 
 How to use?
 Firstly, run the script called setup.bat, this script will move the handbrake folder to your C: drive, then it will add handbrake to your system environmental variables to the path section
